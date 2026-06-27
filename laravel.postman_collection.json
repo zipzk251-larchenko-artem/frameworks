@@ -1,0 +1,63 @@
+{
+  "info": {
+    "name": "Laravel - Dashboard API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET All",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/api/dashboard"
+      }
+    },
+    {
+      "name": "GET By ID",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/api/dashboard/1"
+      }
+    },
+    {
+      "name": "POST Create",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"RAM Usage\",\n  \"type\": \"metric\",\n  \"value\": 50,\n  \"description\": \"Memory usage\"\n}"
+        },
+        "url": "http://127.0.0.1:8000/api/dashboard"
+      }
+    },
+    {
+      "name": "PATCH Update",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"value\": 30\n}"
+        },
+        "url": "http://127.0.0.1:8000/api/dashboard/3"
+      }
+    },
+    {
+      "name": "DELETE",
+      "request": {
+        "method": "DELETE",
+        "url": "http://127.0.0.1:8000/api/dashboard/3"
+      }
+    }
+  ]
+}
